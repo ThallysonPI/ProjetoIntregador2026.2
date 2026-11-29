@@ -1,3 +1,4 @@
+import { useEffect, } from 'react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/chamados.css';
@@ -27,6 +28,9 @@ export default function Calendario() {
   const [visibleMonth, setVisibleMonth] = useState(
     () => new Date(today.getFullYear(), today.getMonth(), 1),
   );
+  useEffect(() => {
+    document.title = 'Calendario | RecolheMais';
+  }, []);
   const [selectedDate, setSelectedDate] = useState(todayKey);
   const [events, setEvents] = useState([]);
   const [isModalOpen, setIsModalOpen] = useState(false);

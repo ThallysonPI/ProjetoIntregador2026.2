@@ -1,12 +1,23 @@
-import { Link } from 'react-router-dom';
+import { useEffect, } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import '../styles/login.css';
 
 export default function TelaLogin() {
+const navigate=useNavigate();
+function handleSubmit(event) {
+  event.preventDefault();
+  navigate("/chamados");
+}
+
+
+  useEffect(()=>{
+document.title='Login | RecolheMais'
+  },[])
   return (
     <div className="login-page">
       <main className="login-container">
         <h2>Entrar</h2>
-        <form>
+        <form onSubmit={handleSubmit}>
           <div className="input-group">
             <label htmlFor="email">E-mail</label>
             <input type="email" id="email" placeholder="Digite seu e-mail" required />

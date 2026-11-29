@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/chamados.css';
@@ -6,7 +7,9 @@ import '../styles/alterarPerfil.css';
 export default function AlterarPerfil() {
   const [avatarPreview, setAvatarPreview] = useState('');
   const [avatarError, setAvatarError] = useState('');
-
+useEffect(() => {
+    document.title = 'Alterar Perfil | RecolheMais';
+},[])
   useEffect(() => {
     return () => {
       if (avatarPreview) {

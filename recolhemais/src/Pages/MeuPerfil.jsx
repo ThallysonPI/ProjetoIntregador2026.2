@@ -1,3 +1,4 @@
+import { useEffect, } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/chamados.css';
 import '../styles/perfil.css';
@@ -6,7 +7,9 @@ export default function MeuPerfil() {
   function handleSubmit(event) {
     event.preventDefault();
   }
-
+ useEffect(() => {
+    document.title = 'Perfil | RecolheMais';
+  }, []);
 
   return (
     <div className="desktop-shell perfil-page">

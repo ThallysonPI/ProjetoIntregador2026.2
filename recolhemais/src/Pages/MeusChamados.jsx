@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom';
-
+import { useEffect, } from 'react';
 import '../styles/meusChamados.css';
 
 export default function MeusChamados() {
+  useEffect(() => {
+    document.title = 'Meus Chamados | RecolheMais';
+  }, []);
   return (
     <div className="desktop-shell meus-chamados-page">
       <aside className="sidebar">

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import '../styles/cadastro.css';
+/*import { supabase } from '../lib/supabase';*/
 
 export default function Cadastro() {  
   const [tipoCadastro, setTipoCadastro] = useState('morador');
@@ -8,8 +9,25 @@ export default function Cadastro() {
   function handleSubmit(event) {
     event.preventDefault();
     navegate('/Chamados');
-  
   }
+  async function testarConexao() {
+  const { error } = await supabase
+    .from('clientes')
+    .select('id')
+    .limit(1);
+
+  if (error) {
+    console.error('Erro na conexão:', error.message);
+  } else {
+    console.log('Conexão com a tabela funcionando!');
+  }
+ 
+}
+<button type="button" onClick={testarConexao}>
+  Testar conexão
+</button>
+
+  
 
   return (
     <div className="cadastro-page">
@@ -30,7 +48,7 @@ export default function Cadastro() {
             aria-pressed={tipoCadastro === 'morador'}
             onClick={() => setTipoCadastro('morador')}
           >
-            Morador
+            Cliente
           </button>
           <button
             type="button"

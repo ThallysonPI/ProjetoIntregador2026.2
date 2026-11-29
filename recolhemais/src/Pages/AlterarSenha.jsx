@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/alterarSenha.css';
 
@@ -5,7 +6,9 @@ export default function AlterarSenha() {
   function handleSubmit(event) {
     event.preventDefault();
   }
-
+  useEffect(() => {
+    document.title = 'Alterar Senha | RecolheMais';
+  }, []);
   return (
     <div className="alterar-senha-page">
       <main className="login-container">

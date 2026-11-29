@@ -1,9 +1,14 @@
-import { Link } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { Link  } from 'react-router-dom';
 import '../styles/home.css';
 
 const publicImagesPath = `${import.meta.env.BASE_URL}imagens/`;
 
 export default function Home() {
+  useEffect(() => {
+      document.title = 'Home | RecolheMais';
+    }, []);
+  
   return (
     <main className="home-page">
       <header id="header">
