@@ -1,0 +1,37 @@
+.map-page-layout { display: flex; gap: 24px; align-items: flex-start; width: 100%; }
+
+.map-wrapper {
+  flex: 1;
+  background: #ffffff;
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.mapa { height: 550px; width: 100%; border-radius: 8px; z-index: 1; }
+
+.info-right-column { width: 340px; display: flex; flex-direction: column; gap: 20px; flex-shrink: 0; }
+
+.status-row { display: flex; justify-content: space-between; align-items: center; }
+.status-label { font-size: 13px; color: #666; }
+.status-small { color: #777; }
+.status-highlight { color: #1b6b1b; font-size: 24px; font-weight: bold; display: block; margin: 4px 0; }
+.status-check {
+  width: 45px; height: 45px; border: 2px solid #1b6b1b; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #1b6b1b; font-size: 20px; font-weight: bold;
+}
+
+.card-heading { margin-bottom: 10px; color: #0d2e0d; }
+
+.step-item { display: flex; align-items: center; gap: 12px; margin-top: 14px; font-size: 14px; color: #444; }
+.step-badge {
+  width: 26px; height: 26px; background-color: #1b6b1b; color: #fff; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: bold; font-size: 13px; flex-shrink: 0;
+}
+
+.chamados-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+.chamado-box { background-color: #f4f5f4; padding: 12px 6px; border-radius: 8px; text-align: center; }
+.chamado-box strong { display: block; font-size: 20px; color: #1b6b1b; }
+.chamado-box span { font-size: 12px; color: #555; }
